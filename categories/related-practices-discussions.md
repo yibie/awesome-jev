@@ -125,3 +125,4 @@ Use this category for public discussion evidence — X threads, Reddit posts, Ha
 - [Awesome RSI](https://github.com/Valen-Team/Awesome-RSI) - Curated list: papers, projects, benchmarks and checkpoints for systems that retain experience and revise their own agent software.
 - [awesome-jev by kraayenjon](https://github.com/kraayenjon/awesome-jev) - Directory: a curated list of Jev use cases and projects, published alongside a searchable companion site.
 - [Awesome Jev by logicrw](https://github.com/logicrw/awesome-jev-projects) - Directory: an ecosystem radar rather than a  plain list, described as source-backed, with entries traced to something that can be checked.
+- [Awesome Jev by cobanov](https://github.com/cobanov/awesome-jev) - Directory: one of several lists of Jev projects, but the only one here that publishes its inclusion test - public source, concrete Jev usage, stated limitations and reproducible evidence.
