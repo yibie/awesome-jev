@@ -75,7 +75,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 - [Finance & Trading](categories/finance-trading.md) — 11 entries
 - [Compliance & Legal](categories/compliance-legal.md) — 7 entries
 - [Content Moderation](categories/content-moderation.md) — 17 entries
-- [Related Practices / Discussions](categories/related-practices-discussions.md) — 116 entries
+- [Related Practices / Discussions](categories/related-practices-discussions.md) — 117 entries
 
 ### Open categories still being seeded
 
@@ -935,6 +935,7 @@ Source file: [`categories/related-practices-discussions.md`](categories/related-
 - [awesome-jev by kraayenjon](https://github.com/kraayenjon/awesome-jev) ![stars](https://img.shields.io/github/stars/kraayenjon/awesome-jev?style=flat-square&label=%E2%98%85) - Directory: a curated list of Jev use cases and projects, published alongside a searchable companion site.
 - [Awesome Jev by logicrw](https://github.com/logicrw/awesome-jev-projects) ![stars](https://img.shields.io/github/stars/logicrw/awesome-jev-projects?style=flat-square&label=%E2%98%85) - Directory: an ecosystem radar rather than a  plain list, described as source-backed, with entries traced to something that can be checked.
 - [Awesome Jev by cobanov](https://github.com/cobanov/awesome-jev) ![stars](https://img.shields.io/github/stars/cobanov/awesome-jev?style=flat-square&label=%E2%98%85) - Directory: one of several lists of Jev projects, but the only one here that publishes its inclusion test - public source, concrete Jev usage, stated limitations and reproducible evidence.
+- [Awesome Jev by valentynkit](https://github.com/valentynkit/awesome-jev-typesafe) ![stars](https://img.shields.io/github/stars/valentynkit/awesome-jev-typesafe?style=flat-square&label=%E2%98%85) - Directory: 203 files with a search site, and installable as a skill through npx so an agent can query the list while working instead of a person reading it afterwards.
 
 ## Submission format
 
