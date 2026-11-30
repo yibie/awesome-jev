@@ -68,7 +68,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 - [Agent Decisions](categories/agent-decisions.md) — 70 entries
 - [Data Labeling & Curation](categories/data-labeling-curation.md) — 12 entries
 - [Evaluation & Benchmarking](categories/evaluation-benchmarking.md) — 55 entries
-- [Calibration & Research](categories/calibration-research.md) — 70 entries
+- [Calibration & Research](categories/calibration-research.md) — 71 entries
 - [Infra / SDKs / Integrations](categories/infra-sdks-integrations.md) — 140 entries
 - [Game & Simulation](categories/game-simulation.md) — 30 entries
 - [Robotics & Physical](categories/robotics-physical.md) — 11 entries
@@ -568,6 +568,7 @@ Source file: [`categories/calibration-research.md`](categories/calibration-resea
 - [Vega](https://github.com/NandhaKishorM/vegaml) ![stars](https://img.shields.io/github/stars/NandhaKishorM/vegaml?style=flat-square&label=%E2%98%85) - Typed decisions from a frozen model: calibrated probabilities, 73k tokens of context and text, image, audio and video input - plus, unusually, an honest "I should not decide" among the answers.
 - [jiwo](https://github.com/jiwidi/jiwo) ![stars](https://img.shields.io/github/stars/jiwidi/jiwo?style=flat-square&label=%E2%98%85) - Small decision models on the Jev wire format: a probability for every option in one forward pass, no generated text, about 50 ms median on a single H100.
 - [reflex](https://github.com/kshetrajna12/reflex) ![stars](https://img.shields.io/github/stars/kshetrajna12/reflex?style=flat-square&label=%E2%98%85) - Tiny decision model: takes a document, ticket or photo plus a list of questions with fixed options and answers all of them at once on your own GPU.
+- [Sous decision model example](https://github.com/roe-ai/sous-examples/tree/main/decision-model) ![stars](https://img.shields.io/github/stars/roe-ai/sous-examples?style=flat-square&label=%E2%98%85) - Support operations: trains a Jev-shaped ticket router on Sous whose `Choice` answers carry calibrated probabilities and a threshold set at a 5% error budget, and asks Jev the same `Choice` on the same 84 held-out tickets to score both for accuracy, calibration error and the share each can route on its own.
 
 ### Infra / SDKs / Integrations
 
