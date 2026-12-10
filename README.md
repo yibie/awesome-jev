@@ -75,7 +75,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 - [Finance & Trading](categories/finance-trading.md) — 11 entries
 - [Compliance & Legal](categories/compliance-legal.md) — 7 entries
 - [Content Moderation](categories/content-moderation.md) — 17 entries
-- [Related Practices / Discussions](categories/related-practices-discussions.md) — 117 entries
+- [Related Practices / Discussions](categories/related-practices-discussions.md) — 118 entries
 
 ### Open categories still being seeded
 
@@ -935,6 +935,7 @@ Source file: [`categories/related-practices-discussions.md`](categories/related-
 - [Awesome Decision Models](https://github.com/AnotiaWang/awesome-decision-models) ![stars](https://img.shields.io/github/stars/AnotiaWang/awesome-decision-models?style=flat-square&label=%E2%98%85) - Curated list: the widest catalogue of these models with the APIs, runtimes and tooling around them, CC0 and community-maintained, and explicit that it is unaffiliated with any model provider.
 - [awesome-jev directory](https://github.com/hellogumbo/awesome-jev) ![stars](https://img.shields.io/github/stars/hellogumbo/awesome-jev?style=flat-square&label=%E2%98%85) - Directory: its README counts 1,686 entries with a searchable site and stars refreshed daily, CC0 and explicitly unaffiliated with TypeSafe.
 - [Jev Guide](https://github.com/2456868764/jevguide) ![stars](https://img.shields.io/github/stars/2456868764/jevguide?style=flat-square&label=%E2%98%85) - Showcase: launch posts and real demos organised by industry, where every listed post is checked against its original X source before it goes in.
+- [Jev Guide (jevguide.top)](https://jevguide.top/en/) - Site: independent bilingual tutorials for Jev with OpenRouter API-key setup, official-vs-OpenRouter channel choice, and runnable cases.
 - [Jev Cookbook](https://github.com/Jev-Engineering/cookbook) ![stars](https://img.shields.io/github/stars/Jev-Engineering/cookbook?style=flat-square&label=%E2%98%85) - Recipes: one hundred notebooks that go from a first Choice question to text and image decisions, in a repo where the recipes are meant to be opened and run rather than read.
 - [Awesome RSI](https://github.com/Valen-Team/Awesome-RSI) ![stars](https://img.shields.io/github/stars/Valen-Team/Awesome-RSI?style=flat-square&label=%E2%98%85) - Curated list: papers, projects, benchmarks and checkpoints for systems that retain experience and revise their own agent software.
 - [awesome-jev by kraayenjon](https://github.com/kraayenjon/awesome-jev) ![stars](https://img.shields.io/github/stars/kraayenjon/awesome-jev?style=flat-square&label=%E2%98%85) - Directory: a curated list of Jev use cases and projects, published alongside a searchable companion site.
