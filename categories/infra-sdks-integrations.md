@@ -12,6 +12,7 @@ Use this category for ecosystem tooling built around Jev — SDKs, wrappers, gat
 
 - [eve](https://github.com/vercel/eve) - Agent frameworks: Vercel's eve engine ships Jev as the default evaluation model (`typesafe-ai/jev`) in its experimental evaluate path.
 - [AI CLI](https://github.com/vercel-labs/ai-cli) - Developer tooling: Vercel Labs CLI that can run Jev as the evaluation model for its `evaluate` command.
+- [jev-agent](https://github.com/RaulLazaro/jev-agent) `{agent: multi}` - MCP ecosystem: optional Jev tool for Claude Code, OpenCode, Orca, Codex and MCP hosts that batches `Noul`, `Choice` and `Score` questions over a caller-supplied state, with OpenCode Go subscription or pay-as-you-go providers, a local spend ledger and bundled official and community skills.
 - [jev-mcp (jkudish)](https://github.com/jkudish/jev-mcp) - MCP ecosystem: MCP server exposing eleven Jev judgment tools (verify, screen, noul, find, rerank, classify, decide, compare, extract, review, gate) behind fail-closed handling, with an agent skill shipped in the npm package so coding agents get judgment policy out of the box.
 - [jev-mcp (blakestone-x)](https://github.com/blakestone-x/jev-mcp) - MCP ecosystem: MCP server exposing Jev classify, score, check, match, and screen as tools for any agent, with confidence on every answer.
 - [zio-typesafe-ai](https://github.com/jamesward/zio-typesafe-ai) - Scala ecosystem: ZIO client for TypeSafe AI with a typed DSL over Jev decisions.
