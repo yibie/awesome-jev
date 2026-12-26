@@ -67,7 +67,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 - [Scoring & Ranking](categories/scoring-ranking.md) — 45 entries
 - [Agent Decisions](categories/agent-decisions.md) — 72 entries
 - [Data Labeling & Curation](categories/data-labeling-curation.md) — 12 entries
-- [Evaluation & Benchmarking](categories/evaluation-benchmarking.md) — 56 entries
+- [Evaluation & Benchmarking](categories/evaluation-benchmarking.md) — 57 entries
 - [Calibration & Research](categories/calibration-research.md) — 70 entries
 - [Infra / SDKs / Integrations](categories/infra-sdks-integrations.md) — 142 entries
 - [Game & Simulation](categories/game-simulation.md) — 30 entries
@@ -496,6 +496,7 @@ Source file: [`categories/evaluation-benchmarking.md`](categories/evaluation-ben
 - [Jev Eval Lab](https://github.com/soraaa013-ops/jev-eval-lab) ![stars](https://img.shields.io/github/stars/soraaa013-ops/jev-eval-lab?style=flat-square&label=%E2%98%85) - Testbed: compares typed judges, generative LLM judges and deterministic baselines on the same pairwise tasks while preserving raw responses, request hashes, latency, probabilities and model versions - and says its focus is evaluation, not that Jev should replace an LLM.
 - [CogJev](https://github.com/dengzhe-hou/CogJev) ![stars](https://img.shields.io/github/stars/dengzhe-hou/CogJev?style=flat-square&label=%E2%98%85) - Model evaluation: asks Jev 1.14 typed `Choice` questions, and `Noul` questions where a probability is needed, on every trial of 24 established cognitive experiments, scoring its decisions against human data and uniform choice next to four open decision models, with a paper and a community leaderboard.
 - [DecisionPivot](https://github.com/StartLuxLabs/DecisionPivot) ![stars](https://img.shields.io/github/stars/StartLuxLabs/DecisionPivot?style=flat-square&label=%E2%98%85) - Diagnostic benchmark: contrast pairs whose two traces differ only in the order of steps, placed at the points where an LLM system has to decide - and models with similar public scores separate widely on it.
+- [jev-polyglot](https://github.com/md-augustolinhares/jev-polyglot) ![stars](https://img.shields.io/github/stars/md-augustolinhares/jev-polyglot?style=flat-square&label=%E2%98%85) - Language evaluation: paired PT-BR vs English audit of jev-1.16.0 on 170 generic agent-decision cases (`Choice` routing, effort and claim support; `Noul` irreversibility guard) with a label-language crossover, finding native-vs-native parity at 95.4% vs 94.3% (McNemar p = 0.388) and publishing all cases, raw results and a bilingual README.
 
 ### Calibration & Research
 
