@@ -63,7 +63,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 
 - [Classification & Routing](categories/classification-routing.md) — 81 entries
 - [Adaptive & Realtime UI](categories/adaptive-realtime-ui.md) — 13 entries
-- [Verification & Guardrails](categories/verification-guardrails.md) — 67 entries
+- [Verification & Guardrails](categories/verification-guardrails.md) — 68 entries
 - [Scoring & Ranking](categories/scoring-ranking.md) — 45 entries
 - [Agent Decisions](categories/agent-decisions.md) — 72 entries
 - [Data Labeling & Curation](categories/data-labeling-curation.md) — 12 entries
@@ -291,6 +291,7 @@ Source file: [`categories/verification-guardrails.md`](categories/verification-g
 - [SystemOne gate](https://github.com/talalkashar/systemone) ![stars](https://img.shields.io/github/stars/talalkashar/systemone?style=flat-square&label=%E2%98%85) - Pre-execution gate: any agent can be the brain, and SystemOne checks its decision before a computer-use program is allowed to run, with mock answers documented explicitly as fixed wiring rather than a model or a judgment.
 - [jevban](https://github.com/FMXExpress/JevBan) ![stars](https://img.shields.io/github/stars/FMXExpress/JevBan?style=flat-square&label=%E2%98%85) - Security: reads web server access logs, spots clients probing for holes, asks a decision model whether each one is really attacking, and bans the ones it convicts - fail2ban with a judge, written in Pascal.
 - [AgentBeam](https://github.com/whyashthakker/beam-cli) ![stars](https://img.shields.io/github/stars/whyashthakker/beam-cli?style=flat-square&label=%E2%98%85) - Agent security: installs hooks into twenty-seven agent harnesses and can optionally route a proposed action through Jev first, asking two independent Noul risk questions or scoring it against a damage rubric.
+- [jevmory](https://github.com/romiluz13/jevmory) ![stars](https://img.shields.io/github/stars/romiluz13/jevmory?style=flat-square&label=%E2%98%85) - Coding agents: audits a memory file line by line, asking Jev a `Noul` on whether recorded evidence supports or contradicts each line and a `Choice` on what to do with it, so stale, wrong and unsupported lines are flagged.
 
 ### Scoring & Ranking
 
